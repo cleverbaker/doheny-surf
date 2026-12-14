@@ -59,11 +59,21 @@ const tideUrl = TIDE_STATION
     `&datum=MLLW&time_zone=lst_ldt&units=english&interval=hilo&format=json`
   : null;
 
-const [marine, forecast, tides] = await Promise.all([
-  getJson(marineUrl),
-  getJson(forecastUrl),
-  tideUrl ? getJson(tideUrl) : null,
-]);
+const [marine, forecast] = await Promise.all([getJson(marineUrl), getJson(forecastUrl)]);
+
+// Tides are optional: a bad station ID should not block the swell and weather update.
+let tides = null;
+if (tideUrl) {
+  try {
+    tides = await getJson(tideUrl);
+    if (!tides.predictions) {
+      console.warn(`Tide response had no predictions (${tides.error?.message ?? 'unknown error'}). Continuing without tides.`);
+      tides = null;
+    }
+  } catch (err) {
+    console.warn(`Tide fetch failed, continuing without tides: ${err.message}`);
+  }
+}
 
 // Merge both hourly feeds by local timestamp "YYYY-MM-DDTHH:MM".
 const hourly = {};
