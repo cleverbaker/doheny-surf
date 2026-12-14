@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doheny Surf</title>
+  <style>
+    :root { --good: #1f8a4c; --bad: #9aa3ad; --ink: #1d2730; --muted: #66727e; --bg: #f5f7f9; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, sans-serif; background: var(--bg); color: var(--ink); }
+    main { max-width: 900px; margin: 0 auto; padding: 24px 16px 48px; }
+    h1 { margin: 0 0 4px; font-size: 1.6rem; }
+    .sub { color: var(--muted); font-size: .9rem; margin-bottom: 20px; }
+    .since { background: #fff; border-radius: 12px; padding: 16px 20px; margin-bottom: 20px; box-shadow: 0 1px 3px #0001; }
+    .since .num { font-size: 2.4rem; font-weight: 700; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+    .card { background: #fff; border-radius: 12px; padding: 16px; box-shadow: 0 1px 3px #0001; border-top: 5px solid var(--bad); }
+    .card.good { border-top-color: var(--good); }
+    .card h2 { margin: 0 0 6px; font-size: 1.05rem; display: flex; justify-content: space-between; align-items: baseline; }
+    .badge { font-size: .75rem; padding: 3px 8px; border-radius: 999px; background: var(--bad); color: #fff; }
+    .card.good .badge { background: var(--good); }
+    dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; margin: 8px 0; font-size: .9rem; }
+    dt { color: var(--muted); }
+    dd { margin: 0; }
+    .tides { font-size: .9rem; margin-top: 8px; }
+    .why { font-size: .8rem; color: var(--muted); margin-top: 8px; }
+    h3 { margin: 28px 0 8px; font-size: 1.05rem; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; font-size: .9rem; }
+    th, td { padding: 8px 10px; text-align: left; border-bottom: 1px solid #eef1f4; }
+    th { background: #fafbfc; color: var(--muted); font-weight: 600; }
+    .err { color: #b42318; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Doheny Surf</h1>
+  <div class="sub" id="meta">Loading…</div>
+
+  <div class="since">
+    <div>Days since last rain</div>
+    <div class="num" id="since">–</div>
+  </div>
+
+  <h2 style="font-size:1.1rem">Next 7 days</h2>
+  <div class="grid" id="forecast"></div>
+
+  <h3>Last 3 days</h3>
+  <table>
+    <thead><tr><th>Date</th><th>Waves</th><th>Swell</th><th>Rain</th><th>Verdict</th></tr></thead>
+    <tbody id="history"></tbody>
+  </table>
+</main>
+
+<script>
+const esc = (s) => String(s ?? '–').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const fmtDay = (ymd) => new Date(ymd + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+const dirName = (deg) => deg == null ? '–' : ['N','NE','E','SE','S','SW','W','NW'][Math.round(deg / 45) % 8];
+
+function card(d) {
+  const tides = d.tides.length
+    ? d.tides.map((t) => `${esc(t.time)} ${esc(t.type)} (${esc(t.ft)} ft)`).join(' · ')
+    : 'Tide data not configured';
+  const why = d.good ? '' : `<div class="why">Not quite: ${d.reasons.map(esc).join(', ')}</div>`;
+  return `<div class="card ${d.good ? 'good' : ''}">
+    <h2>${esc(fmtDay(d.date))} <span class="badge">${d.good ? 'Good for beginners' : 'Not today'}</span></h2>
+    <dl>
+      <dt>Waves</dt><dd>${esc(d.waveFt)} ft</dd>
+      <dt>Swell</dt><dd>${esc(d.swellPeriod)} s</dd>
+      <dt>Wind</dt><dd>${esc(d.windMph)} mph ${dirName(d.windDir)}</dd>
+      <dt>Temp</dt><dd>${esc(d.tempF)}°F</dd>
+      <dt>Rain</dt><dd>${esc(d.precipMm)} mm</dd>
+      <dt>Dry before</dt><dd>${esc(d.dryDaysBefore)} days</dd>
+    </dl>
+    <div class="tides">Tides: ${tides}</div>
+    ${why}
+  </div>`;
+}
+
+fetch('data.json', { cache: 'no-store' })
+  .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then((data) => {
+    const today = data.today;
+    document.getElementById('meta').textContent =
+      `${data.location} · updated ${new Date(data.updated).toLocaleString('en-US', { timeZone: 'America/Los_Angeles' })} PT`;
+    document.getElementById('since').textContent = data.daysSinceRain ?? '–';
+
+    const upcoming = data.days.filter((d) => d.date >= today);
+    const past = data.days.filter((d) => d.date < today).reverse();
+    document.getElementById('forecast').innerHTML = upcoming.map(card).join('') || '<p>No forecast days.</p>';
+
+    document.getElementById('history').innerHTML = past.map((d) => `<tr>
+      <td>${esc(fmtDay(d.date))}</td>
+      <td>${esc(d.waveFt)} ft</td>
+      <td>${esc(d.swellPeriod)} s</td>
+      <td>${esc(d.precipMm)} mm</td>
+      <td>${d.good ? 'Good' : 'Not good'}</td>
+    </tr>`).join('') || '<tr><td colspan="5">No history yet.</td></tr>';
+  })
+  .catch((err) => {
+    document.getElementById('meta').innerHTML = `<span class="err">Could not load data.json (${esc(err.message)}). Run the fetch script first.</span>`;
+  });
+</script>
+</body>
+</html>
