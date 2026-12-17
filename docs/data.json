@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-17T01:47:28.281Z",
+  "updated": "2026-12-17T09:53:44.697Z",
   "location": "Doheny State Beach, Dana Point, CA",
-  "today": "2026-12-16",
+  "today": "2026-12-17",
   "tideStation": "TWC0419",
-  "daysSinceRain": 13,
+  "daysSinceRain": 14,
   "rules": {
     "waveFt": "1–3 ft (mean 6am–4pm)",
     "swellPeriodS": "8+ s (mean 6am–4pm)",
@@ -12,19 +12,6 @@
     "dryDaysBefore": 3
   },
   "days": [
-    {
-      "date": "2026-12-13",
-      "good": true,
-      "reasons": [],
-      "waveFt": 2.8,
-      "swellPeriod": 8.6,
-      "windMph": 4,
-      "windDir": 181,
-      "tempF": 62,
-      "precipMm": 0,
-      "dryDaysBefore": 9,
-      "tides": []
-    },
     {
       "date": "2026-12-14",
       "good": true,
@@ -62,28 +49,7 @@
       "tempF": 64,
       "precipMm": 0,
       "dryDaysBefore": 12,
-      "tides": [
-        {
-          "time": "02:32",
-          "type": "High",
-          "ft": 3.9
-        },
-        {
-          "time": "08:09",
-          "type": "Low",
-          "ft": 2.7
-        },
-        {
-          "time": "13:04",
-          "type": "High",
-          "ft": 3.5
-        },
-        {
-          "time": "20:09",
-          "type": "Low",
-          "ft": 1.1
-        }
-      ]
+      "tides": []
     },
     {
       "date": "2026-12-17",
@@ -91,9 +57,9 @@
       "reasons": [],
       "waveFt": 2.4,
       "swellPeriod": 14.9,
-      "windMph": 5,
-      "windDir": 172,
-      "tempF": 65,
+      "windMph": 6,
+      "windDir": 169,
+      "tempF": 64,
       "precipMm": 0,
       "dryDaysBefore": 13,
       "tides": [
@@ -127,9 +93,9 @@
       ],
       "waveFt": 3.4,
       "swellPeriod": 14,
-      "windMph": 4,
-      "windDir": 173,
-      "tempF": 69,
+      "windMph": 5,
+      "windDir": 175,
+      "tempF": 67,
       "precipMm": 0,
       "dryDaysBefore": 14,
       "tides": [
@@ -164,7 +130,7 @@
       "waveFt": 3.1,
       "swellPeriod": 13.1,
       "windMph": 3,
-      "windDir": 180,
+      "windDir": 172,
       "tempF": 71,
       "precipMm": 0,
       "dryDaysBefore": 15,
@@ -193,14 +159,16 @@
     },
     {
       "date": "2026-12-20",
-      "good": true,
-      "reasons": [],
+      "good": false,
+      "reasons": [
+        "rain 0.2 mm"
+      ],
       "waveFt": 2.9,
       "swellPeriod": 12.6,
-      "windMph": 5,
-      "windDir": 155,
-      "tempF": 66,
-      "precipMm": 0,
+      "windMph": 6,
+      "windDir": 148,
+      "tempF": 67,
+      "precipMm": 0.2,
       "dryDaysBefore": 16,
       "tides": [
         {
@@ -231,15 +199,16 @@
       "reasons": [
         "waves 4.8 ft (want 1–3)",
         "swell 5.7 s (want 8+)",
-        "rain 1 mm"
+        "rain 3.2 mm",
+        "rain in last 3 days"
       ],
       "waveFt": 4.8,
       "swellPeriod": 5.7,
-      "windMph": 8,
-      "windDir": 231,
-      "tempF": 60,
-      "precipMm": 1,
-      "dryDaysBefore": 17,
+      "windMph": 11,
+      "windDir": 257,
+      "tempF": 61,
+      "precipMm": 3.2,
+      "dryDaysBefore": 0,
       "tides": [
         {
           "time": "05:56",
@@ -268,8 +237,8 @@
       ],
       "waveFt": 5.2,
       "swellPeriod": 6.6,
-      "windMph": 8,
-      "windDir": 325,
+      "windMph": 15,
+      "windDir": 314,
       "tempF": 53,
       "precipMm": 0,
       "dryDaysBefore": 0,
@@ -293,6 +262,42 @@
           "time": "20:29",
           "type": "High",
           "ft": 3.6
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "good": false,
+      "reasons": [
+        "rain in last 3 days"
+      ],
+      "waveFt": 2.4,
+      "swellPeriod": 8.3,
+      "windMph": 4,
+      "windDir": 196,
+      "tempF": 53,
+      "precipMm": 0,
+      "dryDaysBefore": 1,
+      "tides": [
+        {
+          "time": "01:08",
+          "type": "Low",
+          "ft": 1.9
+        },
+        {
+          "time": "07:27",
+          "type": "High",
+          "ft": 6.9
+        },
+        {
+          "time": "14:54",
+          "type": "Low",
+          "ft": -1.7
+        },
+        {
+          "time": "21:15",
+          "type": "High",
+          "ft": 3.8
         }
       ]
     }
