@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:07:33.546Z",
+  "updated": "2026-12-19T23:53:06.637Z",
   "location": "Doheny State Beach, Dana Point, CA",
   "today": "2026-12-19",
   "tideStation": "TWC0419",
@@ -61,9 +61,9 @@
       ],
       "waveFt": 3.3,
       "swellPeriod": 12.7,
-      "windMph": 4,
-      "windDir": 200,
-      "tempF": 65,
+      "windMph": 3,
+      "windDir": 171,
+      "tempF": 66,
       "precipMm": 0,
       "dryDaysBefore": 15,
       "tides": [
@@ -94,14 +94,14 @@
       "good": false,
       "reasons": [
         "waves 3.1 ft (want 1–3)",
-        "rain 0.4 mm"
+        "rain 1.8 mm"
       ],
       "waveFt": 3.1,
       "swellPeriod": 12.8,
       "windMph": 7,
-      "windDir": 146,
-      "tempF": 62,
-      "precipMm": 0.4,
+      "windDir": 135,
+      "tempF": 61,
+      "precipMm": 1.8,
       "dryDaysBefore": 16,
       "tides": [
         {
@@ -131,15 +131,15 @@
       "good": false,
       "reasons": [
         "waves 6.5 ft (want 1–3)",
-        "rain 4.5 mm",
+        "rain 17.3 mm",
         "rain in last 3 days"
       ],
       "waveFt": 6.5,
       "swellPeriod": 11.1,
       "windMph": 19,
-      "windDir": 276,
-      "tempF": 60,
-      "precipMm": 4.5,
+      "windDir": 279,
+      "tempF": 59,
+      "precipMm": 17.3,
       "dryDaysBefore": 0,
       "tides": [
         {
@@ -170,8 +170,8 @@
       "waveFt": 5.4,
       "swellPeriod": 7.1,
       "windMph": 4,
-      "windDir": 152,
-      "tempF": 55,
+      "windDir": 174,
+      "tempF": 54,
       "precipMm": 0,
       "dryDaysBefore": 0,
       "tides": [
@@ -207,7 +207,7 @@
       "waveFt": 2.5,
       "swellPeriod": 7.8,
       "windMph": 4,
-      "windDir": 156,
+      "windDir": 155,
       "tempF": 57,
       "precipMm": 0,
       "dryDaysBefore": 1,
@@ -243,7 +243,7 @@
       "waveFt": 1.5,
       "swellPeriod": 11.4,
       "windMph": 4,
-      "windDir": 181,
+      "windDir": 170,
       "tempF": 58,
       "precipMm": 0,
       "dryDaysBefore": 2,
@@ -277,7 +277,7 @@
       "waveFt": 1.8,
       "swellPeriod": 12.2,
       "windMph": 5,
-      "windDir": 189,
+      "windDir": 218,
       "tempF": 58,
       "precipMm": 0,
       "dryDaysBefore": 3,
