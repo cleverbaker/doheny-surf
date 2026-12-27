@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:20:59.940Z",
+  "updated": "2026-12-27T19:49:23.810Z",
   "location": "Doheny State Beach, Dana Point, CA",
   "today": "2026-12-27",
   "tideStation": "TWC0419",
@@ -19,7 +19,7 @@
         "rain in last 3 days"
       ],
       "waveFt": 1.9,
-      "swellPeriod": 11.7,
+      "swellPeriod": 11.3,
       "windMph": 5,
       "windDir": 166,
       "tempF": 57,
@@ -32,7 +32,7 @@
       "good": true,
       "reasons": [],
       "waveFt": 2.1,
-      "swellPeriod": 12.6,
+      "swellPeriod": 12.5,
       "windMph": 5,
       "windDir": 158,
       "tempF": 58,
@@ -58,9 +58,9 @@
       "good": true,
       "reasons": [],
       "waveFt": 3,
-      "swellPeriod": 10,
-      "windMph": 7,
-      "windDir": 205,
+      "swellPeriod": 10.1,
+      "windMph": 6,
+      "windDir": 201,
       "tempF": 62,
       "precipMm": 0,
       "dryDaysBefore": 5,
@@ -86,14 +86,14 @@
       "date": "2026-12-28",
       "good": false,
       "reasons": [
-        "rain 6.3 mm"
+        "rain 0.4 mm"
       ],
       "waveFt": 3,
-      "swellPeriod": 9,
-      "windMph": 8,
-      "windDir": 163,
+      "swellPeriod": 9.1,
+      "windMph": 9,
+      "windDir": 137,
       "tempF": 64,
-      "precipMm": 6.3,
+      "precipMm": 0.4,
       "dryDaysBefore": 6,
       "tides": [
         {
@@ -122,16 +122,16 @@
       "date": "2026-12-29",
       "good": false,
       "reasons": [
-        "waves 4.4 ft (want 1–3)",
-        "rain 5.5 mm",
+        "waves 4.3 ft (want 1–3)",
+        "rain 5.4 mm",
         "rain in last 3 days"
       ],
-      "waveFt": 4.4,
-      "swellPeriod": 9.5,
-      "windMph": 4,
-      "windDir": 202,
-      "tempF": 60,
-      "precipMm": 5.5,
+      "waveFt": 4.3,
+      "swellPeriod": 9.7,
+      "windMph": 6,
+      "windDir": 281,
+      "tempF": 61,
+      "precipMm": 5.4,
       "dryDaysBefore": 0,
       "tides": [
         {
@@ -160,16 +160,16 @@
       "date": "2026-12-30",
       "good": false,
       "reasons": [
-        "waves 4.3 ft (want 1–3)",
-        "rain 12.7 mm",
+        "waves 4.2 ft (want 1–3)",
+        "rain 12.3 mm",
         "rain in last 3 days"
       ],
-      "waveFt": 4.3,
+      "waveFt": 4.2,
       "swellPeriod": 9.9,
-      "windMph": 12,
-      "windDir": 188,
-      "tempF": 60,
-      "precipMm": 12.7,
+      "windMph": 8,
+      "windDir": 150,
+      "tempF": 58,
+      "precipMm": 12.3,
       "dryDaysBefore": 0,
       "tides": [
         {
@@ -198,16 +198,16 @@
       "date": "2026-12-31",
       "good": false,
       "reasons": [
-        "waves 5.2 ft (want 1–3)",
-        "rain 34.8 mm",
+        "waves 5.1 ft (want 1–3)",
+        "rain 30.2 mm",
         "rain in last 3 days"
       ],
-      "waveFt": 5.2,
-      "swellPeriod": 9.5,
-      "windMph": 15,
-      "windDir": 163,
-      "tempF": 62,
-      "precipMm": 34.8,
+      "waveFt": 5.1,
+      "swellPeriod": 9.4,
+      "windMph": 14,
+      "windDir": 159,
+      "tempF": 61,
+      "precipMm": 30.2,
       "dryDaysBefore": 0,
       "tides": [
         {
@@ -238,15 +238,15 @@
       "reasons": [
         "waves 11.1 ft (want 1–3)",
         "thunderstorm forecast",
-        "rain 52.5 mm",
+        "rain 60.2 mm",
         "rain in last 3 days"
       ],
       "waveFt": 11.1,
-      "swellPeriod": 9.5,
-      "windMph": 24,
-      "windDir": 223,
+      "swellPeriod": 8.7,
+      "windMph": 23,
+      "windDir": 201,
       "tempF": 59,
-      "precipMm": 52.5,
+      "precipMm": 60.2,
       "dryDaysBefore": 0,
       "tides": [
         {
@@ -276,16 +276,16 @@
       "good": false,
       "reasons": [
         "waves 10.6 ft (want 1–3)",
-        "swell 7.8 s (want 8+)",
-        "rain 1.4 mm",
+        "swell 7.7 s (want 8+)",
+        "rain 0.8 mm",
         "rain in last 3 days"
       ],
       "waveFt": 10.6,
-      "swellPeriod": 7.8,
-      "windMph": 8,
-      "windDir": 280,
+      "swellPeriod": 7.7,
+      "windMph": 6,
+      "windDir": 214,
       "tempF": 55,
-      "precipMm": 1.4,
+      "precipMm": 0.8,
       "dryDaysBefore": 0,
       "tides": [
         {
