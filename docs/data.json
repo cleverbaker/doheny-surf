@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-28T11:34:35.918Z",
+  "updated": "2026-12-28T22:29:54.329Z",
   "location": "Doheny State Beach, Dana Point, CA",
   "today": "2026-12-28",
   "tideStation": "TWC0419",
-  "daysSinceRain": 0,
+  "daysSinceRain": 7,
   "rules": {
     "waveFt": "1–3 ft (mean 6am–4pm)",
     "swellPeriodS": "8+ s (mean 6am–4pm)",
@@ -43,7 +43,7 @@
       "good": true,
       "reasons": [],
       "waveFt": 2.9,
-      "swellPeriod": 10,
+      "swellPeriod": 9.4,
       "windMph": 6,
       "windDir": 199,
       "tempF": 62,
@@ -55,15 +55,14 @@
       "date": "2026-12-28",
       "good": false,
       "reasons": [
-        "waves 3 ft (want 1–3)",
-        "rain 2.2 mm"
+        "waves 3 ft (want 1–3)"
       ],
       "waveFt": 3,
-      "swellPeriod": 9.1,
+      "swellPeriod": 9,
       "windMph": 5,
-      "windDir": 126,
-      "tempF": 64,
-      "precipMm": 2.2,
+      "windDir": 137,
+      "tempF": 63,
+      "precipMm": 0,
       "dryDaysBefore": 6,
       "tides": [
         {
@@ -92,17 +91,16 @@
       "date": "2026-12-29",
       "good": false,
       "reasons": [
-        "waves 4.7 ft (want 1–3)",
-        "rain 19.1 mm",
-        "rain in last 3 days"
+        "waves 4.4 ft (want 1–3)",
+        "rain 5.1 mm"
       ],
-      "waveFt": 4.7,
-      "swellPeriod": 9.4,
-      "windMph": 4,
-      "windDir": 158,
+      "waveFt": 4.4,
+      "swellPeriod": 9.8,
+      "windMph": 5,
+      "windDir": 62,
       "tempF": 56,
-      "precipMm": 19.1,
-      "dryDaysBefore": 0,
+      "precipMm": 5.1,
+      "dryDaysBefore": 7,
       "tides": [
         {
           "time": "01:24",
@@ -130,16 +128,16 @@
       "date": "2026-12-30",
       "good": false,
       "reasons": [
-        "waves 5.7 ft (want 1–3)",
-        "rain 10.3 mm",
+        "waves 4.5 ft (want 1–3)",
+        "rain 10 mm",
         "rain in last 3 days"
       ],
-      "waveFt": 5.7,
-      "swellPeriod": 9.8,
+      "waveFt": 4.5,
+      "swellPeriod": 10,
       "windMph": 7,
-      "windDir": 151,
-      "tempF": 60,
-      "precipMm": 10.3,
+      "windDir": 132,
+      "tempF": 59,
+      "precipMm": 10,
       "dryDaysBefore": 0,
       "tides": [
         {
@@ -168,16 +166,16 @@
       "date": "2026-12-31",
       "good": false,
       "reasons": [
-        "waves 5.4 ft (want 1–3)",
-        "rain 30.9 mm",
+        "waves 5.6 ft (want 1–3)",
+        "rain 22.2 mm",
         "rain in last 3 days"
       ],
-      "waveFt": 5.4,
-      "swellPeriod": 10,
-      "windMph": 12,
-      "windDir": 169,
-      "tempF": 63,
-      "precipMm": 30.9,
+      "waveFt": 5.6,
+      "swellPeriod": 9.6,
+      "windMph": 10,
+      "windDir": 156,
+      "tempF": 62,
+      "precipMm": 22.2,
       "dryDaysBefore": 0,
       "tides": [
         {
@@ -206,17 +204,18 @@
       "date": "2027-01-01",
       "good": false,
       "reasons": [
-        "waves 7.2 ft (want 1–3)",
+        "waves 8.9 ft (want 1–3)",
+        "swell 6.7 s (want 8+)",
         "thunderstorm forecast",
-        "rain 51.7 mm",
+        "rain 57.1 mm",
         "rain in last 3 days"
       ],
-      "waveFt": 7.2,
-      "swellPeriod": 8.6,
+      "waveFt": 8.9,
+      "swellPeriod": 6.7,
       "windMph": 24,
-      "windDir": 160,
+      "windDir": 161,
       "tempF": 62,
-      "precipMm": 51.7,
+      "precipMm": 57.1,
       "dryDaysBefore": 0,
       "tides": [
         {
@@ -245,17 +244,17 @@
       "date": "2027-01-02",
       "good": false,
       "reasons": [
-        "waves 12.2 ft (want 1–3)",
-        "thunderstorm forecast",
-        "rain 3.4 mm",
+        "waves 8.9 ft (want 1–3)",
+        "swell 7.6 s (want 8+)",
+        "rain 9.1 mm",
         "rain in last 3 days"
       ],
-      "waveFt": 12.2,
-      "swellPeriod": 8.2,
-      "windMph": 23,
-      "windDir": 285,
+      "waveFt": 8.9,
+      "swellPeriod": 7.6,
+      "windMph": 10,
+      "windDir": 269,
       "tempF": 58,
-      "precipMm": 3.4,
+      "precipMm": 9.1,
       "dryDaysBefore": 0,
       "tides": [
         {
@@ -284,13 +283,14 @@
       "date": "2027-01-03",
       "good": false,
       "reasons": [
-        "waves 4.9 ft (want 1–3)",
+        "waves 4.8 ft (want 1–3)",
+        "swell 7.5 s (want 8+)",
         "rain in last 3 days"
       ],
-      "waveFt": 4.9,
-      "swellPeriod": 8.5,
-      "windMph": 4,
-      "windDir": 147,
+      "waveFt": 4.8,
+      "swellPeriod": 7.5,
+      "windMph": 9,
+      "windDir": 114,
       "tempF": 58,
       "precipMm": 0,
       "dryDaysBefore": 0,
