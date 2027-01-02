@@ -1,7 +1,7 @@
 {
-  "updated": "2027-01-02T06:21:51.406Z",
+  "updated": "2027-01-02T16:17:44.844Z",
   "location": "Doheny State Beach, Dana Point, CA",
-  "today": "2027-01-01",
+  "today": "2027-01-02",
   "tideStation": "TWC0419",
   "daysSinceRain": 0,
   "rules": {
@@ -12,21 +12,6 @@
     "dryDaysBefore": 3
   },
   "days": [
-    {
-      "date": "2026-12-29",
-      "good": false,
-      "reasons": [
-        "waves 4.8 ft (want 1–3)"
-      ],
-      "waveFt": 4.8,
-      "swellPeriod": 9.1,
-      "windMph": 5,
-      "windDir": 201,
-      "tempF": 60,
-      "precipMm": 0,
-      "dryDaysBefore": 7,
-      "tides": []
-    },
     {
       "date": "2026-12-30",
       "good": false,
@@ -64,55 +49,34 @@
       "date": "2027-01-01",
       "good": false,
       "reasons": [
-        "waves 9.8 ft (want 1–3)",
-        "rain 229.4 mm",
+        "waves 9.4 ft (want 1–3)",
+        "rain 222.9 mm",
         "rain in last 3 days"
       ],
-      "waveFt": 9.8,
+      "waveFt": 9.4,
       "swellPeriod": 8.9,
       "windMph": 22,
       "windDir": 173,
       "tempF": 61,
-      "precipMm": 229.4,
+      "precipMm": 222.9,
       "dryDaysBefore": 0,
-      "tides": [
-        {
-          "time": "04:05",
-          "type": "High",
-          "ft": 5
-        },
-        {
-          "time": "11:37",
-          "type": "Low",
-          "ft": 0.7
-        },
-        {
-          "time": "17:35",
-          "type": "High",
-          "ft": 2.9
-        },
-        {
-          "time": "22:08",
-          "type": "Low",
-          "ft": 2
-        }
-      ]
+      "tides": []
     },
     {
       "date": "2027-01-02",
       "good": false,
       "reasons": [
-        "waves 8 ft (want 1–3)",
+        "waves 7.9 ft (want 1–3)",
         "swell 6.7 s (want 8+)",
-        "rain 2.9 mm",
+        "rain 7.2 mm",
         "rain in last 3 days"
       ],
-      "waveFt": 8,
+      "waveFt": 7.9,
       "swellPeriod": 6.7,
       "windMph": 8,
-      "windDir": 203,
+      "windDir": 198,
       "tempF": 56,
-      "precipMm": 2.9,
+      "precipMm": 7.2,
       "dryDaysBefore": 0,
       "tides": [
         {
@@ -141,17 +105,16 @@
       "date": "2027-01-03",
       "good": false,
       "reasons": [
-        "waves 4.7 ft (want 1–3)",
-        "swell 7.9 s (want 8+)",
-        "rain 0.8 mm",
+        "waves 4.5 ft (want 1–3)",
+        "rain 7.7 mm",
         "rain in last 3 days"
       ],
-      "waveFt": 4.7,
-      "swellPeriod": 7.9,
-      "windMph": 4,
-      "windDir": 85,
+      "waveFt": 4.5,
+      "swellPeriod": 8.1,
+      "windMph": 5,
+      "windDir": 115,
       "tempF": 54,
-      "precipMm": 0.8,
+      "precipMm": 7.7,
       "dryDaysBefore": 0,
       "tides": [
         {
@@ -180,17 +143,17 @@
       "date": "2027-01-04",
       "good": false,
       "reasons": [
-        "waves 4.4 ft (want 1–3)",
-        "swell 5 s (want 8+)",
-        "rain 6 mm",
+        "waves 4.6 ft (want 1–3)",
+        "swell 4.8 s (want 8+)",
+        "rain 15.5 mm",
         "rain in last 3 days"
       ],
-      "waveFt": 4.4,
-      "swellPeriod": 5,
-      "windMph": 5,
-      "windDir": 237,
-      "tempF": 63,
-      "precipMm": 6,
+      "waveFt": 4.6,
+      "swellPeriod": 4.8,
+      "windMph": 3,
+      "windDir": 123,
+      "tempF": 59,
+      "precipMm": 15.5,
       "dryDaysBefore": 0,
       "tides": [
         {
@@ -214,14 +177,14 @@
       "date": "2027-01-05",
       "good": false,
       "reasons": [
-        "waves 3.2 ft (want 1–3)",
+        "waves 3.1 ft (want 1–3)",
         "rain in last 3 days"
       ],
-      "waveFt": 3.2,
-      "swellPeriod": 10.9,
-      "windMph": 4,
-      "windDir": 190,
-      "tempF": 62,
+      "waveFt": 3.1,
+      "swellPeriod": 9.7,
+      "windMph": 3,
+      "windDir": 163,
+      "tempF": 63,
       "precipMm": 0,
       "dryDaysBefore": 0,
       "tides": [
@@ -254,10 +217,10 @@
         "rain in last 3 days"
       ],
       "waveFt": 2.8,
-      "swellPeriod": 10.9,
-      "windMph": 3,
-      "windDir": 184,
-      "tempF": 63,
+      "swellPeriod": 10.8,
+      "windMph": 4,
+      "windDir": 208,
+      "tempF": 64,
       "precipMm": 0,
       "dryDaysBefore": 1,
       "tides": [
@@ -287,14 +250,14 @@
       "date": "2027-01-07",
       "good": false,
       "reasons": [
-        "waves 4.9 ft (want 1–3)",
-        "swell 7.5 s (want 8+)",
+        "waves 4.1 ft (want 1–3)",
+        "swell 7.9 s (want 8+)",
         "rain in last 3 days"
       ],
-      "waveFt": 4.9,
-      "swellPeriod": 7.5,
-      "windMph": 5,
-      "windDir": 139,
+      "waveFt": 4.1,
+      "swellPeriod": 7.9,
+      "windMph": 4,
+      "windDir": 161,
       "tempF": 63,
       "precipMm": 0,
       "dryDaysBefore": 2,
@@ -316,6 +279,42 @@
         },
         {
           "time": "21:37",
+          "type": "High",
+          "ft": 3.6
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "good": false,
+      "reasons": [
+        "waves 3.8 ft (want 1–3)"
+      ],
+      "waveFt": 3.8,
+      "swellPeriod": 11.2,
+      "windMph": 3,
+      "windDir": 205,
+      "tempF": 66,
+      "precipMm": 0,
+      "dryDaysBefore": 3,
+      "tides": [
+        {
+          "time": "02:23",
+          "type": "Low",
+          "ft": 2
+        },
+        {
+          "time": "08:31",
+          "type": "High",
+          "ft": 5.7
+        },
+        {
+          "time": "15:48",
+          "type": "Low",
+          "ft": -0.6
+        },
+        {
+          "time": "22:06",
           "type": "High",
           "ft": 3.6
         }
